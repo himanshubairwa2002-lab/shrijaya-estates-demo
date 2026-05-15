@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Shrijaya Estates Services — Real Estate in Panaji, Goa</title>
+<meta name="description" content="Shrijaya Estates Services — trusted real estate consultants in Panaji, Goa. Residential flats, bungalows, plots, commercial spaces and car rentals across Goa." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0e6b4f;
+    --green-dark:#0a5440;
+    --gold:#c9a14a;
+    --cream:#fbf8f2;
+    --ink:#1d2b25;
+    --muted:#5b6a63;
+    --line:#e5dfd1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;line-height:1.2;color:var(--ink)}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* Nav */
+  header{position:fixed;top:0;left:0;right:0;background:rgba(251,248,242,.92);backdrop-filter:blur(10px);z-index:50;border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1180px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--green-dark)}
+  .logo .mark{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--green),var(--green-dark));display:grid;place-items:center;color:var(--gold);font-weight:700;font-family:'Playfair Display',serif}
+  .nav-links{display:flex;gap:32px}
+  .nav-links a{font-size:14px;font-weight:500;color:var(--ink);transition:color .2s}
+  .nav-links a:hover{color:var(--green)}
+  .cta{background:var(--green);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;transition:all .2s;border:none;cursor:pointer}
+  .cta:hover{background:var(--green-dark);transform:translateY(-1px)}
+  .burger{display:none;background:none;border:none;font-size:24px;color:var(--ink);cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(10,40,30,.55),rgba(10,40,30,.55)),url('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:center;z-index:-1}
+  .hero-content{color:#fff;max-width:760px}
+  .badge{display:inline-block;background:rgba(201,161,74,.18);border:1px solid var(--gold);color:var(--gold);padding:6px 14px;border-radius:999px;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:600;margin-bottom:24px}
+  .hero h1{color:#fff;font-size:clamp(36px,5.5vw,64px);margin-bottom:24px}
+  .hero h1 span{color:var(--gold);font-style:italic}
+  .hero p{font-size:18px;color:rgba(255,255,255,.88);margin-bottom:36px;max-width:600px}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+  .btn-gold{background:var(--gold);color:var(--ink);padding:14px 28px;border-radius:999px;font-weight:600;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+  .btn-gold:hover{background:#d4ad55;transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff;padding:14px 28px;border-radius:999px;font-weight:600;transition:all .2s}
+  .btn-ghost:hover{background:#fff;color:var(--ink)}
+
+  /* Search */
+  .search-bar{position:relative;background:#fff;border-radius:16px;padding:8px;margin-top:48px;display:flex;gap:8px;box-shadow:0 20px 50px rgba(0,0,0,.15);max-width:760px;flex-wrap:wrap}
+  .search-bar select,.search-bar input{flex:1;min-width:140px;border:none;padding:14px 16px;font-size:14px;font-family:inherit;color:var(--ink);background:transparent;outline:none;border-right:1px solid var(--line)}
+  .search-bar button{background:var(--green);color:#fff;border:none;padding:14px 28px;border-radius:12px;font-weight:600;cursor:pointer;font-family:inherit;font-size:14px}
+  .search-bar button:hover{background:var(--green-dark)}
+
+  /* Sections */
+  section{padding:96px 0}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 56px}
+  .eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;margin-bottom:12px;display:block}
+  .section-head h2{font-size:clamp(30px,3.5vw,44px);margin-bottom:16px}
+  .section-head p{color:var(--muted);font-size:17px}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+  .about-img img{width:100%;height:100%;object-fit:cover}
+  .about-img::after{content:"";position:absolute;inset:0;background:linear-gradient(45deg,rgba(14,107,79,.1),transparent)}
+  .about-text h2{font-size:42px;margin-bottom:20px}
+  .about-text p{color:var(--muted);margin-bottom:18px;font-size:16px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;padding-top:36px;border-top:1px solid var(--line)}
+  .stat-num{font-family:'Playfair Display',serif;font-size:38px;font-weight:700;color:var(--green);display:block}
+  .stat-lbl{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+
+  /* Services */
+  .services{background:#fff}
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .svc{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:36px 28px;transition:all .3s;cursor:pointer}
+  .svc:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(14,107,79,.12);border-color:var(--green)}
+  .svc-icon{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--green),var(--green-dark));display:grid;place-items:center;margin-bottom:20px;font-size:24px}
+  .svc h3{font-size:22px;margin-bottom:10px}
+  .svc p{color:var(--muted);font-size:15px}
+
+  /* Properties */
+  .props-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+  .prop{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.04);transition:all .3s;border:1px solid var(--line)}
+  .prop:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.1)}
+  .prop-img{aspect-ratio:4/3;overflow:hidden;position:relative}
+  .prop-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .prop:hover .prop-img img{transform:scale(1.08)}
+  .prop-tag{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--ink);padding:5px 12px;border-radius:999px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+  .prop-body{padding:24px}
+  .prop-price{font-family:'Playfair Display',serif;font-size:24px;color:var(--green);font-weight:700;margin-bottom:6px}
+  .prop h3{font-size:18px;margin-bottom:6px}
+  .prop-loc{color:var(--muted);font-size:14px;margin-bottom:16px;display:flex;align-items:center;gap:6px}
+  .prop-meta{display:flex;gap:18px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .prop-meta span{display:flex;align-items:center;gap:6px}
+
+  /* Why us */
+  .why{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;border-radius:24px;padding:72px 56px;margin:96px auto;max-width:1180px}
+  .why .section-head h2,.why .eyebrow{color:#fff}
+  .why .eyebrow{color:var(--gold)}
+  .why .section-head p{color:rgba(255,255,255,.8)}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-top:48px}
+  .why-item{text-align:center}
+  .why-item .num{font-family:'Playfair Display',serif;font-size:48px;color:var(--gold);display:block;margin-bottom:8px}
+  .why-item h3{color:#fff;font-size:18px;margin-bottom:6px}
+  .why-item p{color:rgba(255,255,255,.75);font-size:14px}
+
+  /* Testimonials */
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .testi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px}
+  .stars{color:var(--gold);margin-bottom:14px;font-size:16px}
+  .testi p{color:var(--ink);font-style:italic;margin-bottom:20px;font-size:15px}
+  .testi-author{display:flex;align-items:center;gap:12px}
+  .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--gold));color:#fff;display:grid;place-items:center;font-weight:700}
+  .testi-name{font-weight:600;font-size:14px}
+  .testi-role{font-size:12px;color:var(--muted)}
+
+  /* Contact */
+  .contact{background:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+  .contact-info h2{font-size:38px;margin-bottom:16px}
+  .contact-info p{color:var(--muted);margin-bottom:32px}
+  .info-item{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start}
+  .info-icon{width:44px;height:44px;border-radius:12px;background:var(--cream);border:1px solid var(--line);display:grid;place-items:center;color:var(--green);font-size:18px;flex-shrink:0}
+  .info-item h4{font-size:14px;margin-bottom:2px}
+  .info-item p{color:var(--muted);font-size:14px;margin:0}
+  form{background:var(--cream);padding:36px;border-radius:20px;border:1px solid var(--line)}
+  .field{margin-bottom:18px}
+  label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--ink)}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:14px;background:#fff;outline:none;transition:border-color .2s}
+  input:focus,select:focus,textarea:focus{border-color:var(--green)}
+  textarea{resize:vertical;min-height:110px}
+  form button{width:100%;background:var(--green);color:#fff;border:none;padding:14px;border-radius:10px;font-weight:600;cursor:pointer;font-family:inherit;font-size:15px;transition:background .2s}
+  form button:hover{background:var(--green-dark)}
+
+  /* Footer */
+  footer{background:var(--ink);color:rgba(255,255,255,.7);padding:64px 0 24px}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+  footer h4{color:#fff;font-family:'Inter',sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:20px}
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:10px;font-size:14px}
+  footer ul li a:hover{color:var(--gold)}
+  .foot-brand .logo{color:#fff;margin-bottom:16px}
+  .foot-brand p{font-size:14px;line-height:1.7;margin-bottom:16px}
+  .socials{display:flex;gap:12px}
+  .socials a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:background .2s}
+  .socials a:hover{background:var(--gold);color:var(--ink)}
+  .copy{text-align:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;color:rgba(255,255,255,.5)}
+
+  /* WhatsApp float */
+  .wa-float{position:fixed;bottom:24px;right:24px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:0 12px 30px rgba(37,211,102,.4);z-index:40;transition:transform .2s}
+  .wa-float:hover{transform:scale(1.1)}
+
+  @media (max-width:880px){
+    .nav-links{display:none}
+    .burger{display:block}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .why{padding:56px 28px;margin:64px 16px}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
+    section{padding:72px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo"><span class="mark">S</span>Shrijaya Estates</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#properties">Properties</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="cta">Get in Touch</a>
+    <button class="burger" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-content">
+    <span class="badge">Trusted in Goa Since 2013</span>
+    <h1>Discover Your <span>Dream Home</span><br>in the Heart of Goa</h1>
+    <p>From sun-soaked bungalows in Panaji to elegant flats by the coast — Shrijaya Estates Services helps you find, buy, sell or rent the perfect property in Goa.</p>
+    <div class="hero-actions">
+      <a href="#properties" class="btn-gold">Browse Properties →</a>
+      <a href="tel:+918888480222" class="btn-ghost">📞 +91 88884 80222</a>
+    </div>
+
+    <div class="search-bar">
+      <select><option>Property Type</option><option>Residential Flat</option><option>Bungalow</option><option>Plot</option><option>Commercial</option></select>
+      <select><option>Location</option><option>Panaji</option><option>Mapusa</option><option>Margao</option><option>Calangute</option><option>Vasco</option></select>
+      <select><option>Budget</option><option>Under ₹50L</option><option>₹50L - ₹1Cr</option><option>₹1Cr - ₹3Cr</option><option>₹3Cr+</option></select>
+      <button>Search</button>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80" alt="Goan property" />
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">About Us</span>
+      <h2>A Local Name You Can Trust in Goan Real Estate</h2>
+      <p>Founded by Mr. S. Haldankar, Shrijaya Estates Services has been guiding families, investors and businesses through the Goa property market for over a decade. Based near the Municipal Market in Panaji, we combine deep local knowledge with honest, personalised service.</p>
+      <p>Whether you're searching for a coastal retreat, a city flat, agricultural land or a commercial space — we bring you hand-picked listings, transparent dealings and a smooth end-to-end experience.</p>
+      <div class="stats">
+        <div><span class="stat-num">11+</span><span class="stat-lbl">Years of Service</span></div>
+        <div><span class="stat-num">500+</span><span class="stat-lbl">Happy Clients</span></div>
+        <div><span class="stat-num">200+</span><span class="stat-lbl">Properties Closed</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Comprehensive Real Estate Services</h2>
+      <p>From your first viewing to handover of keys — we handle every step with care and clarity.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="svc-icon">🏠</div><h3>Residential Flats</h3><p>1, 2 & 3 BHK apartments in Panaji, Porvorim, Mapusa and other prime Goan locations.</p></div>
+      <div class="svc"><div class="svc-icon">🏡</div><h3>Bungalows & Villas</h3><p>Standalone Goan-Portuguese bungalows and luxury villas with private gardens & sea views.</p></div>
+      <div class="svc"><div class="svc-icon">🌴</div><h3>Plots & Land</h3><p>Residential and agricultural plots with verified titles, ready for your dream build.</p></div>
+      <div class="svc"><div class="svc-icon">🏢</div><h3>Commercial Property</h3><p>Shops, offices and retail spaces in prime commercial belts of Panaji and beyond.</p></div>
+      <div class="svc"><div class="svc-icon">📦</div><h3>Portable Offices</h3><p>Ready-to-deploy portable office cabins for sites, events and short-term needs.</p></div>
+      <div class="svc"><div class="svc-icon">🚗</div><h3>Car Rentals</h3><p>Self-drive and chauffeur-driven car rentals to explore Goa on your terms.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="properties">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Featured Listings</span>
+      <h2>Handpicked Properties for You</h2>
+      <p>A curated selection of the most sought-after homes and investments across Goa.</p>
+    </div>
+    <div class="props-grid">
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">For Sale</span><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹1.85 Cr</div>
+          <h3>3 BHK Sea-View Apartment</h3>
+          <div class="prop-loc">📍 Dona Paula, Panaji</div>
+          <div class="prop-meta"><span>🛏 3 Beds</span><span>🛁 3 Baths</span><span>📐 1,650 sqft</span></div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">For Sale</span><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹3.20 Cr</div>
+          <h3>Portuguese-Style Bungalow</h3>
+          <div class="prop-loc">📍 Old Goa</div>
+          <div class="prop-meta"><span>🛏 4 Beds</span><span>🛁 4 Baths</span><span>📐 3,200 sqft</span></div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">For Rent</span><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹45,000 <span style="font-size:14px;color:var(--muted)">/mo</span></div>
+          <h3>2 BHK Furnished Flat</h3>
+          <div class="prop-loc">📍 Miramar, Panaji</div>
+          <div class="prop-meta"><span>🛏 2 Beds</span><span>🛁 2 Baths</span><span>📐 1,100 sqft</span></div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">Plot</span><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹85 Lakh</div>
+          <h3>Residential Plot</h3>
+          <div class="prop-loc">📍 Porvorim, North Goa</div>
+          <div class="prop-meta"><span>📐 450 sqm</span><span>🌳 Corner Plot</span></div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">Commercial</span><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹95 Lakh</div>
+          <h3>Office Space — 18 Junho Rd</h3>
+          <div class="prop-loc">📍 Panaji Centre</div>
+          <div class="prop-meta"><span>📐 850 sqft</span><span>🅿 Parking</span></div>
+        </div>
+      </div>
+      <div class="prop">
+        <div class="prop-img"><span class="prop-tag">Featured</span><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt=""></div>
+        <div class="prop-body">
+          <div class="prop-price">₹5.50 Cr</div>
+          <h3>Luxury Villa with Pool</h3>
+          <div class="prop-loc">📍 Assagao, North Goa</div>
+          <div class="prop-meta"><span>🛏 5 Beds</span><span>🛁 5 Baths</span><span>📐 4,800 sqft</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="why">
+    <div class="section-head">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Real Estate, the Goan Way</h2>
+      <p>Honest counsel, verified listings and a personal touch that bigger portals simply can't match.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><span class="num">01</span><h3>Local Expertise</h3><p>Born and built in Panaji — we know every gali, every gaonkari rule, every fair price.</p></div>
+      <div class="why-item"><span class="num">02</span><h3>Verified Titles</h3><p>Every listing is checked for clear title, conversion sanad, and legal compliance.</p></div>
+      <div class="why-item"><span class="num">03</span><h3>End-to-End Service</h3><p>Site visits, negotiation, paperwork, registration — we walk with you to the finish line.</p></div>
+      <div class="why-item"><span class="num">04</span><h3>No Hidden Fees</h3><p>Transparent commissions and pricing, agreed in writing before we begin.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Client Stories</span>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi"><div class="stars">★★★★★</div><p>"Mr. Haldankar helped us find our retirement home in Dona Paula. Patient, honest and never pushy. The paperwork was spotless."</p><div class="testi-author"><div class="avatar">RA</div><div><div class="testi-name">Rohit & Anita Pai</div><div class="testi-role">Homebuyers, Pune</div></div></div></div>
+      <div class="testi"><div class="stars">★★★★★</div><p>"We rented our Miramar flat through Shrijaya within two weeks. Tenants were properly vetted — best decision we made."</p><div class="testi-author"><div class="avatar">MF</div><div><div class="testi-name">Maria Fernandes</div><div class="testi-role">Property Owner, Panaji</div></div></div></div>
+      <div class="testi"><div class="stars">★★★★★</div><p>"As an NRI buyer, I needed someone I could trust remotely. Shrijaya handled everything end-to-end. Highly recommended."</p><div class="testi-author"><div class="avatar">VK</div><div><div class="testi-name">Vikram Kamat</div><div class="testi-role">NRI Investor, Dubai</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Let's Find Your Perfect Property</h2>
+      <p>Drop by our Panaji office, call us, or send a message — we typically respond within a few hours.</p>
+      <div class="info-item"><div class="info-icon">📍</div><div><h4>Office Address</h4><p>T-52, 3rd Floor, Wadji Building, Caetano de Albuquerque Rd, Near Municipal Market, Panaji, Goa 403001</p></div></div>
+      <div class="info-item"><div class="info-icon">📞</div><div><h4>Phone</h4><p><a href="tel:+918888480222">+91 88884 80222</a></p></div></div>
+      <div class="info-item"><div class="info-icon">✉️</div><div><h4>Email</h4><p><a href="mailto:info@shrijayaestates.in">info@shrijayaestates.in</a></p></div></div>
+      <div class="info-item"><div class="info-icon">🕒</div><div><h4>Hours</h4><p>Mon – Sat · 9:30 AM to 7:00 PM</p></div></div>
+    </div>
+    <form onsubmit="event.preventDefault();this.innerHTML='<div style=\'text-align:center;padding:40px\'><div style=\'font-size:48px;margin-bottom:16px\'>✓</div><h3 style=\'margin-bottom:10px\'>Thank you!</h3><p style=\'color:var(--muted)\'>We&rsquo;ll get back to you shortly.</p></div>'">
+      <div class="field"><label>Full Name</label><input type="text" required placeholder="Your name"></div>
+      <div class="field"><label>Phone</label><input type="tel" required placeholder="+91 ..."></div>
+      <div class="field"><label>Email</label><input type="email" placeholder="you@example.com"></div>
+      <div class="field"><label>I'm interested in</label>
+        <select><option>Buying a property</option><option>Selling my property</option><option>Renting</option><option>Plot / Land</option><option>Commercial Space</option><option>Car Rental</option></select>
+      </div>
+      <div class="field"><label>Message</label><textarea placeholder="Tell us what you're looking for..."></textarea></div>
+      <button type="submit">Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#" class="logo"><span class="mark">S</span>Shrijaya Estates</a>
+        <p>Your trusted real estate partner in Goa since 2013. Residential, commercial, plots & rentals — all under one roof.</p>
+        <div class="socials"><a href="#">f</a><a href="#">in</a><a href="#">ig</a><a href="https://wa.me/918888480222">wa</a></div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#properties">Properties</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Services</h4><ul><li>Residential Flats</li><li>Bungalows</li><li>Plots & Land</li><li>Commercial</li><li>Car Rentals</li></ul></div>
+      <div><h4>Reach Us</h4><ul><li>Panaji, Goa 403001</li><li>+91 88884 80222</li><li>info@shrijayaestates.in</li><li>Mon–Sat · 9:30–7:00</li></ul></div>
+    </div>
+    <div class="copy">© 2026 Shrijaya Estates Services · Proprietor: S. Haldankar · All rights reserved · Demo website</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918888480222" class="wa-float" title="Chat on WhatsApp">💬</a>
+
+<script>
+  // Smooth nav highlight + close mobile menu on click
+  document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('open')));
+  // Header shadow on scroll
+  window.addEventListener('scroll',()=>{document.querySelector('header').style.boxShadow=window.scrollY>20?'0 4px 20px rgba(0,0,0,.06)':'none'});
+</script>
+</body>
+</html>
